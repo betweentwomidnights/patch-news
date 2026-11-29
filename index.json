@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-11-27",
+  "checkedThrough": "2026-11-28",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -56,9 +56,19 @@
       "status": "quiet",
       "releases": 0,
       "merges": 0
+    },
+    "2026-11-28": {
+      "status": "posted",
+      "releases": 1,
+      "merges": 4
     }
   },
   "posts": [
+    {
+      "date": "2026-11-28",
+      "title": "training yuey on whole songs",
+      "summary": "training tests with a four-minute song now fit an 8 GB laptop GPU, though the vocal styles still need listening checks."
+    },
     {
       "date": "2026-11-26",
       "title": "fresh news on the first visit",
