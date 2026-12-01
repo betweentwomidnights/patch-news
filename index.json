@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-11-29",
+  "checkedThrough": "2026-11-30",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -66,9 +66,19 @@
       "status": "posted",
       "releases": 2,
       "merges": 5
+    },
+    "2026-11-30": {
+      "status": "posted",
+      "releases": 5,
+      "merges": 24
     }
   },
   "posts": [
+    {
+      "date": "2026-11-30",
+      "title": "yuey trained a style on an M4",
+      "summary": "an M4 MacBook Air completed custom music training and rendered with the new style, while app integration is still being tested."
+    },
     {
       "date": "2026-11-29",
       "title": "yuey’s overnight runs made their first demos",
