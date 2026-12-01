@@ -77,7 +77,67 @@
     {
       "date": "2026-11-30",
       "title": "yuey trained a style on an M4",
-      "summary": "an M4 MacBook Air completed custom music training and rendered with the new style, while app integration is still being tested."
+      "summary": "yuey trained a custom style on an M4, and a Stable Audio 3 fix quieted noise in clips that end between whole seconds.",
+      "diagram": {
+        "title": "how yuey training gets from the M4 to gary",
+        "steps": [
+          {
+            "label": "GGML on Apple Silicon",
+            "detail": "the shared engine got the missing piece that was stopping yuey training on Macs.",
+            "url": "https://github.com/betweentwomidnights/ggml/commit/b56ca77e85a266387fef76f34fee768b6d1e61fb"
+          },
+          {
+            "label": "yuey",
+            "detail": "we trained a style on three tracks on an M4 Air and made audio with it.",
+            "url": "https://github.com/betweentwomidnights/yuey.cpp/pull/60#issuecomment-7287420342"
+          },
+          {
+            "label": "gary4local",
+            "detail": "the app in development can train or import yuey styles and edit their captions.",
+            "url": "https://github.com/betweentwomidnights/gary-localhost-installer/pull/43"
+          },
+          {
+            "label": "gary4juce",
+            "detail": "the DAW plugin in development separates song planning from rendering, so each can be adjusted on its own.",
+            "url": "https://github.com/betweentwomidnights/gary4juce/pull/20"
+          }
+        ],
+        "caption": "training from the Mac app still needs a hands-on check. the M4 test used 30-second excerpts. whole-song training was still too slow to recommend on that Air."
+      },
+      "comparison": {
+        "title": "less noise in short Stable Audio 3 clips",
+        "caption": "the quietest tenth of a second in a small sound-effects test, over three runs on CPU. lower dB means quieter. two-second clips were identical before and after.",
+        "url": "https://github.com/betweentwomidnights/sa3.cpp/pull/109",
+        "unit": "dB",
+        "axis": [
+          -100,
+          0
+        ],
+        "rows": [
+          {
+            "label": "1.5-second clip",
+            "before": [
+              -44,
+              -38
+            ],
+            "after": [
+              -90,
+              -80
+            ]
+          },
+          {
+            "label": "2.2-second clip",
+            "before": [
+              -25,
+              -22
+            ],
+            "after": [
+              -96,
+              -93
+            ]
+          }
+        ]
+      }
     },
     {
       "date": "2026-11-29",

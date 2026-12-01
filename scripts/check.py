@@ -2,6 +2,7 @@
 
 from datetime import date
 import json
+import math
 from pathlib import Path
 import re
 
@@ -35,6 +36,33 @@ def validate_diagram(diagram, key):
               f"invalid diagram link for {key}")
 
 
+def validate_comparison(chart, key):
+    def valid_text(value, limit):
+        return isinstance(value, str) and bool(value.strip()) and len(value) <= limit and "—" not in value
+
+    def valid_range(value):
+        return (isinstance(value, list) and len(value) == 2
+                and all(type(n) in (float, int) and math.isfinite(n) for n in value)
+                and value[0] <= value[1])
+
+    check(isinstance(chart, dict), f"invalid comparison for {key}")
+    for field, limit in (("title", 80), ("caption", 320), ("unit", 12)):
+        check(valid_text(chart.get(field), limit), f"invalid comparison {field} for {key}")
+    url = chart.get("url")
+    check(valid_text(url, 500) and re.fullmatch(r"https://github\.com/[\w.-]+/[\w.-]+(?:/[^\s]*)?", url),
+          f"invalid comparison link for {key}")
+    axis, rows = chart.get("axis"), chart.get("rows")
+    check(valid_range(axis) and axis[0] < axis[1] and math.isfinite(axis[1] - axis[0]),
+          f"invalid comparison axis for {key}")
+    check(isinstance(rows, list) and 1 <= len(rows) <= 5, f"invalid comparison rows for {key}")
+    for row in rows:
+        check(isinstance(row, dict) and valid_text(row.get("label"), 50), f"invalid comparison row for {key}")
+        for stage in ("before", "after"):
+            span = row.get(stage)
+            check(valid_range(span) and axis[0] <= span[0] <= span[1] <= axis[1],
+                  f"invalid comparison {stage} range for {key}")
+
+
 def main():
     index = json.loads((ROOT / "index.json").read_text())
     days, posts = index["days"], index["posts"]
@@ -62,6 +90,8 @@ def main():
                   f"invalid summary for {key}")
         if "diagram" in post:
             validate_diagram(post["diagram"], key)
+        if "comparison" in post:
+            validate_comparison(post["comparison"], key)
         markdown = (ROOT / "posts" / f"{key}.md").read_text().strip()
         check(0 < len(markdown) < 8000 and "—" not in markdown, f"invalid Markdown for {key}")
         links = re.findall(r"\[[^\]\n]+\]\(([^)]+)\)", markdown)
