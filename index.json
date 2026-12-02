@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-11-30",
+  "checkedThrough": "2026-12-01",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -71,9 +71,19 @@
       "status": "posted",
       "releases": 5,
       "merges": 24
+    },
+    "2026-12-01": {
+      "status": "posted",
+      "releases": 4,
+      "merges": 2
     }
   },
   "posts": [
+    {
+      "date": "2026-12-01",
+      "title": "yuey’s custom styles reach the desktop apps",
+      "summary": "train or import a custom music style and use it in the plugin, with Windows and M4 checks complete; musical quality still needs work."
+    },
     {
       "date": "2026-11-30",
       "title": "yuey trained a style on an M4",
