@@ -10,6 +10,9 @@ from urllib.parse import urlencode
 from zoneinfo import ZoneInfo
 
 PHOENIX = ZoneInfo("America/Phoenix")
+NEWS_CUTOFF = time(4)
+FIRST_FOUR_AM_BOUNDARY = date(2026, 12, 2)
+ONE_DAY = timedelta(days=1)
 ROOT = Path(__file__).resolve().parent.parent
 
 
@@ -91,24 +94,44 @@ def collect(repo, start, stop):
     return repo, results
 
 
-def utc_midnight(day):
-    return datetime.combine(day, time.min, PHOENIX).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+def edition_start(day):
+    # The December 1 edition bridges the old midnight and new 4 a.m. boundary.
+    cutoff = NEWS_CUTOFF if day >= FIRST_FOUR_AM_BOUNDARY else time.min
+    return datetime.combine(day, cutoff, PHOENIX)
+
+
+def edition_for(stamp):
+    local = stamp.astimezone(PHOENIX)
+    day = local.date()
+    return day - ONE_DAY if local < edition_start(day) else day
+
+
+def utc_stamp(stamp):
+    return stamp.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
 def main():
-    yesterday = datetime.now(PHOENIX).date() - timedelta(days=1)
+    latest_completed = edition_for(datetime.now(PHOENIX)) - ONE_DAY
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--from", dest="first", type=date.fromisoformat, default=yesterday)
-    parser.add_argument("--through", type=date.fromisoformat, default=yesterday)
+    parser.add_argument("--from", dest="first", type=date.fromisoformat, default=latest_completed)
+    parser.add_argument("--through", type=date.fromisoformat, default=latest_completed)
     args = parser.parse_args()
-    if not args.first <= args.through <= yesterday:
-        parser.error("use a range of completed Phoenix dates")
+    if not args.first <= args.through <= latest_completed:
+        parser.error("use a range of completed Phoenix news editions")
 
-    start, stop = utc_midnight(args.first), utc_midnight(args.through + timedelta(days=1))
+    start = utc_stamp(edition_start(args.first))
+    stop = utc_stamp(edition_start(args.through + ONE_DAY))
     repos = json.loads((ROOT / "repos.json").read_text())
     with ThreadPoolExecutor(max_workers=4) as pool:
         activity = dict(pool.map(lambda repo: collect(repo, start, stop), repos))
-    print(json.dumps({"from": str(args.first), "through": str(args.through), "repos": activity}, indent=2))
+    for events in activity.values():
+        for event in events:
+            stamp = datetime.strptime(event["time"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+            event["edition"] = edition_for(stamp).isoformat()
+    print(json.dumps({
+        "from": str(args.first), "through": str(args.through),
+        "start": start, "stop": stop, "repos": activity,
+    }, indent=2))
 
 
 if __name__ == "__main__":

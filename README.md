@@ -14,13 +14,19 @@ for a local replay with an existing GitHub CLI sign-in, run:
 python3 scripts/collect.py --from 2026-11-20 --through 2026-11-23
 ```
 
-the collector reads repo metadata, published releases, pull requests and default-branch commits. an older PR's current body can contain edits from after the replay date. use evidence dated on or before the day you're writing about.
+the collector reads repo metadata, published releases, pull requests and default-branch commits. an older PR's current body can contain edits from after the replay date. use evidence within the edition’s window. the collector prints the UTC start and stop and labels each result with its edition.
+
+## when a news day ends
+
+editions roll over at 4 a.m. Arizona time (America/Phoenix). the edition dated december 2 covers 4 a.m. december 2 up to 4 a.m. december 3. the 7:17 a.m. scheduled run has the previous edition’s complete window.
+
+december 1 is the one longer edition, from midnight december 1 up to 4 a.m. december 2. editions through november 30 keep their original midnight windows.
 
 ## feed format
 
 - `posts/YYYY-MM-DD.md` contains short paragraphs with ordinary Markdown links to GitHub. the title lives in the index. use blank lines between paragraphs.
 - `index.json` has a `version` of 1, a `checkedThrough` date or null, a `days` map keyed by date, and a `posts` array of date and title pairs. a post can also include a `summary`: one plain sentence, under 160 characters, that someone who has never used gary could follow (the site shows it under the title and in the archive). a post can also include a `diagram` with a title, two to five steps, and a caption. each step has a `label`, `detail`, and public GitHub `url`. a post can also include a `comparison` with `title`, `caption`, a public GitHub `url`, a short `unit`, an `axis` of two increasing numbers, and one to five `rows`. each row has a `label` and two ordered numeric ranges, `before` and `after`, within the axis. equal endpoints show one measurement. see november 30 in the index for an example of both visuals.
-- each recorded day has a `status` of `posted` or `quiet` and a nonnegative integer count of `releases` and `merges`. count public releases, including published prereleases, by publication time. count distinct PRs merged to default branches by merge time. the chart leaves a gap for an unchecked date.
-- for each posted day there is exactly one index entry and Markdown file. quiet days have no post. `checkedThrough` is the most recent successfully checked date.
+- each recorded day has a `status` of `posted` or `quiet` and a nonnegative integer count of `releases` and `merges`. count public releases, including published prereleases, by publication time within the edition. count distinct PRs merged to default branches by merge time within the same window. the chart leaves a gap for an unchecked date.
+- for each posted day there is exactly one index entry and Markdown file. quiet days have no post. `checkedThrough` is the most recent successfully checked edition date.
 
 commit a new post and its index entry together. user-facing corrections can be made by editing the dated file and its title in the same commit. use `python3 scripts/check.py` to check the index and its files before pushing.
