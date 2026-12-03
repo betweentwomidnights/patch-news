@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-12-01",
+  "checkedThrough": "2026-12-02",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -76,9 +76,19 @@
       "status": "posted",
       "releases": 4,
       "merges": 3
+    },
+    "2026-12-02": {
+      "status": "posted",
+      "releases": 5,
+      "merges": 12
     }
   },
   "posts": [
+    {
+      "date": "2026-12-02",
+      "title": "a style browser and an iPhone stem test",
+      "summary": "a style browser is in development, and a native stem-separation test now finishes cleanly on an iPhone 13."
+    },
     {
       "date": "2026-12-01",
       "title": "yuey styles ship and a gary catalog takes shape",
