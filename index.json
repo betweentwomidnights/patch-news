@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-12-02",
+  "checkedThrough": "2026-12-03",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -81,9 +81,19 @@
       "status": "posted",
       "releases": 5,
       "merges": 12
+    },
+    "2026-12-03": {
+      "status": "posted",
+      "releases": 2,
+      "merges": 9
     }
   },
   "posts": [
+    {
+      "date": "2026-12-03",
+      "title": "gary’s style catalog is open",
+      "summary": "find and install Stable Audio 3 styles inside gary, or submit your own for a person to listen to before it’s listed."
+    },
     {
       "date": "2026-12-02",
       "title": "a style browser and an iPhone stem test",
