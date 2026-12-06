@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-12-04",
+  "checkedThrough": "2026-12-05",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -88,6 +88,11 @@
       "merges": 9
     },
     "2026-12-04": {
+      "status": "quiet",
+      "releases": 0,
+      "merges": 0
+    },
+    "2026-12-05": {
       "status": "quiet",
       "releases": 0,
       "merges": 0
