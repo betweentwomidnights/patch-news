@@ -148,6 +148,26 @@
           }
         ],
         "caption": "a guide to the tour prepared for the iPhone update."
+      },
+      "kit": {
+        "title": "my drum kit",
+        "pads": [
+          "kick",
+          "snare",
+          "closed hat",
+          "open hat",
+          "clap",
+          "tom",
+          "rim",
+          "perc"
+        ],
+        "folders": [
+          "kicks",
+          "snares",
+          "hats",
+          "percussion"
+        ],
+        "caption": "an example setup. a saved kit remembers the sounds on all eight pads and how each one plays."
       }
     },
     {

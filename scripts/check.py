@@ -76,6 +76,17 @@ def validate_tour(tour, key):
         check(slide.get("icon") in TOUR_ICONS, f"invalid tour slide icon for {key}")
 
 
+def validate_kit(kit, key):
+    check(isinstance(kit, dict), f"invalid kit for {key}")
+    check(valid_text(kit.get("title"), 80), f"invalid kit title for {key}")
+    check(valid_text(kit.get("caption"), 220), f"invalid kit caption for {key}")
+    pads, folders = kit.get("pads"), kit.get("folders")
+    check(isinstance(pads, list) and len(pads) == 8 and all(valid_text(pad, 24) for pad in pads),
+          f"invalid kit pads for {key}")
+    check(isinstance(folders, list) and 1 <= len(folders) <= 5 and
+          all(valid_text(folder, 40) for folder in folders), f"invalid kit folders for {key}")
+
+
 def main():
     index = json.loads((ROOT / "index.json").read_text())
     days, posts = index["days"], index["posts"]
@@ -107,6 +118,8 @@ def main():
             validate_comparison(post["comparison"], key)
         if "tour" in post:
             validate_tour(post["tour"], key)
+        if "kit" in post:
+            validate_kit(post["kit"], key)
         markdown = (ROOT / "posts" / f"{key}.md").read_text().strip()
         check(0 < len(markdown) < 8000 and "—" not in markdown, f"invalid Markdown for {key}")
         links = re.findall(r"\[[^\]\n]+\]\(([^)]+)\)", markdown)
