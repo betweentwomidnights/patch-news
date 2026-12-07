@@ -107,7 +107,48 @@
     {
       "date": "2026-12-06",
       "title": "save a kit in gary4beatbox",
-      "summary": "the iPhone app in development saves reusable eight-pad sample kits and adds a tour of its new music-making tools."
+      "summary": "the iPhone app in development saves reusable eight-pad sample kits and adds a tour of its new music-making tools.",
+      "tour": {
+        "title": "the seven slides in the gary4beatbox v4.1 tour",
+        "slides": [
+          {
+            "label": "the editor",
+            "icon": "pencil",
+            "detail": "trim a track, set its volume, and draw in filter or reverb."
+          },
+          {
+            "label": "stems",
+            "icon": "audio-lines",
+            "detail": "pull apart vocals, drums and bass, then keep the parts you want."
+          },
+          {
+            "label": "pads",
+            "icon": "circle-dot",
+            "detail": "put a sound on a pad, play it, and record what you play."
+          },
+          {
+            "label": "build a kit",
+            "icon": "grid-2x2",
+            "detail": "save all eight pads and their settings to use again."
+          },
+          {
+            "label": "layer",
+            "icon": "plus",
+            "detail": "record the mic or the pads over a track that’s already playing."
+          },
+          {
+            "label": "automation",
+            "icon": "waves",
+            "detail": "draw where a custom Stable Audio 3 style gets stronger or fades away."
+          },
+          {
+            "label": "bring your own audio",
+            "icon": "download",
+            "detail": "import audio from Files or share it to gary from another app."
+          }
+        ],
+        "caption": "a guide to the tour prepared for the iPhone update."
+      }
     },
     {
       "date": "2026-12-05",

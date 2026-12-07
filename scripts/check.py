@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 
 ROOT = Path(__file__).resolve().parent.parent
+TOUR_ICONS = ("pencil", "audio-lines", "circle-dot", "grid-2x2", "plus", "waves", "download")
 
 
 def check(condition, message):
@@ -18,10 +19,11 @@ def iso_day(value):
     return isinstance(value, str) and date.fromisoformat(value).isoformat() == value
 
 
-def validate_diagram(diagram, key):
-    def valid_text(value, limit):
-        return isinstance(value, str) and bool(value.strip()) and len(value) <= limit and "—" not in value
+def valid_text(value, limit):
+    return isinstance(value, str) and bool(value.strip()) and len(value) <= limit and "—" not in value
 
+
+def validate_diagram(diagram, key):
     check(isinstance(diagram, dict), f"invalid diagram for {key}")
     check(valid_text(diagram.get("title"), 80), f"invalid diagram title for {key}")
     check(valid_text(diagram.get("caption"), 220), f"invalid diagram caption for {key}")
@@ -37,9 +39,6 @@ def validate_diagram(diagram, key):
 
 
 def validate_comparison(chart, key):
-    def valid_text(value, limit):
-        return isinstance(value, str) and bool(value.strip()) and len(value) <= limit and "—" not in value
-
     def valid_range(value):
         return (isinstance(value, list) and len(value) == 2
                 and all(type(n) in (float, int) and math.isfinite(n) for n in value)
@@ -61,6 +60,20 @@ def validate_comparison(chart, key):
             span = row.get(stage)
             check(valid_range(span) and axis[0] <= span[0] <= span[1] <= axis[1],
                   f"invalid comparison {stage} range for {key}")
+
+
+def validate_tour(tour, key):
+    check(isinstance(tour, dict), f"invalid tour for {key}")
+    check(valid_text(tour.get("title"), 80), f"invalid tour title for {key}")
+    if "caption" in tour:
+        check(valid_text(tour["caption"], 220), f"invalid tour caption for {key}")
+    slides = tour.get("slides")
+    check(isinstance(slides, list) and 2 <= len(slides) <= 7, f"invalid tour slides for {key}")
+    for slide in slides:
+        check(isinstance(slide, dict), f"invalid tour slide for {key}")
+        check(valid_text(slide.get("label"), 60), f"invalid tour slide label for {key}")
+        check(valid_text(slide.get("detail"), 150), f"invalid tour slide detail for {key}")
+        check(slide.get("icon") in TOUR_ICONS, f"invalid tour slide icon for {key}")
 
 
 def main():
@@ -92,6 +105,8 @@ def main():
             validate_diagram(post["diagram"], key)
         if "comparison" in post:
             validate_comparison(post["comparison"], key)
+        if "tour" in post:
+            validate_tour(post["tour"], key)
         markdown = (ROOT / "posts" / f"{key}.md").read_text().strip()
         check(0 < len(markdown) < 8000 and "—" not in markdown, f"invalid Markdown for {key}")
         links = re.findall(r"\[[^\]\n]+\]\(([^)]+)\)", markdown)
