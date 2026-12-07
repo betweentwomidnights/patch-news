@@ -88,12 +88,12 @@
       "merges": 9
     },
     "2026-12-04": {
-      "status": "quiet",
+      "status": "posted",
       "releases": 0,
       "merges": 0
     },
     "2026-12-05": {
-      "status": "quiet",
+      "status": "posted",
       "releases": 0,
       "merges": 0
     },
@@ -108,6 +108,16 @@
       "date": "2026-12-06",
       "title": "save a kit in gary4beatbox",
       "summary": "the iPhone app in development saves reusable eight-pad sample kits and adds a tour of its new music-making tools."
+    },
+    {
+      "date": "2026-12-05",
+      "title": "filter and reverb are back in gary4beatbox",
+      "summary": "the iPhone build in development brings back filter and reverb in the editor and on the pads, and makes the drawer easier to slide."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "split a recording on your iPhone",
+      "summary": "the iPhone build in development can split a recording into parts, let you listen to each one, and mix back the pieces you want."
     },
     {
       "date": "2026-12-03",

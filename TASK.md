@@ -25,6 +25,8 @@ verify the milestone and its news edition from accessible source evidence, using
 
 before publishing, read private-sourced copy as an outside reader. leave out credentials, private hosts and storage details, deployment or access procedures, unreleased vulnerability details, and personal or tester information. keep the useful product consequence and the stage of the work. if the story needs private detail outside the approved topics, flag it for the owner. private activity does not go into the public release or merge counts.
 
+before marking an edition quiet, check for verified milestones in the approved private product areas as well as public activity. an edition can have a post and zero public releases or merges. december 4 and 5, 2026 are examples: iPhone stem separation and the return of filter and reverb each earned a post about work in development.
+
 ## choose what to post
 
 post when a project moves forward in a way worth telling. a new build people can try, a fix with a visible effect, a real hardware test, or several repos converging on the same application can all be news. a lot of routine commits can still be a quiet day. compare with the last time we wrote about the same work. a newer PR timestamp or a restatement of the same status is a quiet result.
