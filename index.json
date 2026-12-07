@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-12-05",
+  "checkedThrough": "2026-12-06",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -96,9 +96,19 @@
       "status": "quiet",
       "releases": 0,
       "merges": 0
+    },
+    "2026-12-06": {
+      "status": "posted",
+      "releases": 0,
+      "merges": 0
     }
   },
   "posts": [
+    {
+      "date": "2026-12-06",
+      "title": "save a kit in gary4beatbox",
+      "summary": "the iPhone app in development saves reusable eight-pad sample kits and adds a tour of its new music-making tools."
+    },
     {
       "date": "2026-12-03",
       "title": "gary’s style catalog is open",
