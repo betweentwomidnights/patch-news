@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-12-06",
+  "checkedThrough": "2026-12-07",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -101,9 +101,19 @@
       "status": "posted",
       "releases": 0,
       "merges": 0
+    },
+    "2026-12-07": {
+      "status": "posted",
+      "releases": 0,
+      "merges": 2
     }
   },
   "posts": [
+    {
+      "date": "2026-12-07",
+      "title": "keep the whole track when a layer stops",
+      "summary": "the iPhone build fixes cut-off tracks and silent pads, while Android’s new editing tools have passed their first emulator checks."
+    },
     {
       "date": "2026-12-06",
       "title": "save a kit in gary4beatbox",
