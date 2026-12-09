@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-12-07",
+  "checkedThrough": "2026-12-08",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -106,9 +106,40 @@
       "status": "posted",
       "releases": 0,
       "merges": 2
+    },
+    "2026-12-08": {
+      "status": "posted",
+      "releases": 0,
+      "merges": 3
     }
   },
   "posts": [
+    {
+      "date": "2026-12-08",
+      "title": "android’s new workspace comes together",
+      "summary": "the Android development build adds recording count-ins and keeps the full backing track when you finish a layer early.",
+      "tour": {
+        "title": "add a short part without shortening your track",
+        "slides": [
+          {
+            "label": "start a layer",
+            "icon": "plus",
+            "detail": "record a mic or pad performance over your backing track after the audible count-in."
+          },
+          {
+            "label": "stop your part",
+            "icon": "circle-dot",
+            "detail": "stop recording where your part ends. a short fade joins it back into the backing track."
+          },
+          {
+            "label": "keep the whole track",
+            "icon": "audio-lines",
+            "detail": "the rest of the backing track stays, so your new part can cover just one section."
+          }
+        ],
+        "caption": "Android development behavior checked with a 28.1-second track on an emulator. phone checks are still pending."
+      }
+    },
     {
       "date": "2026-12-07",
       "title": "keep the whole track when a layer stops",
