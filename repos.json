@@ -11,5 +11,6 @@
   "betweentwomidnights/yuey.cpp",
   "betweentwomidnights/stems.cpp",
   "betweentwomidnights/ggml",
-  "betweentwomidnights/the-patch-next"
+  "betweentwomidnights/the-patch-next",
+  "betweentwomidnights/mrt.cpp"
 ]

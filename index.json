@@ -113,12 +113,40 @@
       "merges": 3
     },
     "2026-12-09": {
-      "status": "quiet",
+      "status": "posted",
       "releases": 0,
       "merges": 0
     }
   },
   "posts": [
+    {
+      "date": "2026-12-09",
+      "title": "magenta plays along on the spark",
+      "summary": "a browser demo lets you play into Magenta RealTime 3 and blend accompaniment styles as you go.",
+      "comparison": {
+        "title": "getting ready audio to playback",
+        "caption": "DGX Spark, CUDA Q8_0, same one-minute WAV input paced in 40 ms blocks, 40 ms playback buffer and up to 5 ms simulated input jitter. Values are p95 software handoff times.",
+        "url": "https://github.com/betweentwomidnights/mrt.cpp/blob/11d098bbf7c9e3f0e79d6459f877ded1f03d289b/docs/BENCHMARKS.md",
+        "unit": "ms",
+        "axis": [
+          0,
+          35
+        ],
+        "rows": [
+          {
+            "label": "software handoff",
+            "before": [
+              30.23,
+              30.23
+            ],
+            "after": [
+              0.87,
+              0.87
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-08",
       "title": "android’s new workspace comes together",
