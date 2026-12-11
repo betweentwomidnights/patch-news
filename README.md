@@ -32,3 +32,7 @@ december 1 is the one longer edition, from midnight december 1 up to 4 a.m. dece
 - for each posted day there is exactly one index entry and Markdown file. quiet days have no post. `checkedThrough` is the most recent successfully checked edition date.
 
 commit a new post and its index entry together. user-facing corrections can be made by editing the dated file and its title in the same commit. use `python3 scripts/check.py` to check the index and its files before pushing.
+
+### youtube videos
+
+an index post may have a `videos` array. each entry has a YouTube `id` (11 characters using letters, digits, underscores or hyphens) and the published `title` (up to 100 characters). the site builds the thumbnail and watch link from the ID. describe what viewers will see in the dated Markdown. for a video-only edition, the index video entry supplies the source link. keep GitHub counts scoped to `repos.json`.

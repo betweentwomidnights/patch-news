@@ -120,10 +120,20 @@ def main():
             validate_tour(post["tour"], key)
         if "kit" in post:
             validate_kit(post["kit"], key)
+        videos = post.get("videos", [])
+        check(isinstance(videos, list), f"invalid videos for {key}")
+        for video in videos:
+            check(isinstance(video, dict), f"invalid video for {key}")
+            video_id, video_title = video.get("id"), video.get("title")
+            check(isinstance(video_id, str) and re.fullmatch(r"[A-Za-z0-9_-]{11}", video_id),
+                  f"invalid video id for {key}")
+            check(isinstance(video_title, str) and bool(video_title.strip()) and len(video_title) <= 100,
+                  f"invalid video title for {key}")
+        check(len({video["id"] for video in videos}) == len(videos), f"duplicate video for {key}")
         markdown = (ROOT / "posts" / f"{key}.md").read_text().strip()
         check(0 < len(markdown) < 8000 and "—" not in markdown, f"invalid Markdown for {key}")
         links = re.findall(r"\[[^\]\n]+\]\(([^)]+)\)", markdown)
-        check(links and all(link.startswith("https://github.com/") for link in links),
+        check((links or videos) and all(link.startswith("https://github.com/") for link in links),
               f"missing or invalid source links for {key}")
     print(f"checked {len(days)} days and {len(posts)} posts")
 

@@ -161,7 +161,13 @@
             ]
           }
         ]
-      }
+      },
+      "videos": [
+        {
+          "id": "J2ozunLTRn0",
+          "title": "training a stable audio 3 lora the slow way - gary4juce v5"
+        }
+      ]
     },
     {
       "date": "2026-12-09",
