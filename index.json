@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-12-09",
+  "checkedThrough": "2026-12-10",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -116,9 +116,53 @@
       "status": "posted",
       "releases": 0,
       "merges": 0
+    },
+    "2026-12-10": {
+      "status": "posted",
+      "releases": 0,
+      "merges": 3
     }
   },
   "posts": [
+    {
+      "date": "2026-12-10",
+      "title": "the shared training engine moves to ggml 1.2",
+      "summary": "the engine behind local style training was updated, and short YuE2 tests produced identical audio and training files.",
+      "comparison": {
+        "title": "ACE-Step render time with grouped GPU operations",
+        "caption": "RTX 5070 Laptop GPU, same GGML build. Median time from launch to WAV for a 12-second clip at eight steps, over six timed pairs per backend. Before is fusion off, after is fusion on.",
+        "url": "https://github.com/betweentwomidnights/ggml/pull/26",
+        "unit": "s",
+        "axis": [
+          0,
+          5
+        ],
+        "rows": [
+          {
+            "label": "CUDA",
+            "before": [
+              3.977,
+              3.977
+            ],
+            "after": [
+              3.853,
+              3.853
+            ]
+          },
+          {
+            "label": "Vulkan",
+            "before": [
+              4.471,
+              4.471
+            ],
+            "after": [
+              4.317,
+              4.317
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-09",
       "title": "magenta plays along on the spark",
