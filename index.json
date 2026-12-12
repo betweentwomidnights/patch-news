@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-12-10",
+  "checkedThrough": "2026-12-11",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -121,9 +121,40 @@
       "status": "posted",
       "releases": 0,
       "merges": 3
+    },
+    "2026-12-11": {
+      "status": "posted",
+      "releases": 0,
+      "merges": 4
     }
   },
   "posts": [
+    {
+      "date": "2026-12-11",
+      "title": "training magenta realtime 3 to play along",
+      "summary": "magenta can learn a new backing part from paired recordings, and its browser demo can now add accompaniment to a track you drop in.",
+      "diagram": {
+        "title": "from two tracks to an accompaniment model",
+        "steps": [
+          {
+            "label": "export two tracks",
+            "detail": "line up a backing track and the part you want the model to learn.",
+            "url": "https://github.com/betweentwomidnights/mrt.cpp/blob/c67fd94a20c03a06fe34b744add66cbbc650d3da/docs/LORA.md#prepare-synchronized-stems"
+          },
+          {
+            "label": "train a LoRA",
+            "detail": "let magenta hear the backing track and learn from the isolated part.",
+            "url": "https://github.com/betweentwomidnights/mrt.cpp/blob/c67fd94a20c03a06fe34b744add66cbbc650d3da/docs/LORA.md#train"
+          },
+          {
+            "label": "load it and listen",
+            "detail": "merge the LoRA into a model you can audition offline or play with live.",
+            "url": "https://github.com/betweentwomidnights/mrt.cpp/blob/c67fd94a20c03a06fe34b744add66cbbc650d3da/docs/LORA.md#merge-and-listen"
+          }
+        ],
+        "caption": "the first Spark test used a six-second synthetic keys and bass pair."
+      }
+    },
     {
       "date": "2026-12-10",
       "title": "the shared training engine moves to ggml 1.2",
