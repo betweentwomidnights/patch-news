@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-12-11",
+  "checkedThrough": "2026-12-12",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -126,9 +126,64 @@
       "status": "posted",
       "releases": 0,
       "merges": 4
+    },
+    "2026-12-12": {
+      "status": "posted",
+      "releases": 1,
+      "merges": 7
     }
   },
   "posts": [
+    {
+      "date": "2026-12-12",
+      "title": "darius gets a native release and jam moves into the daw",
+      "summary": "the first Darius runtime builds are available for Windows and Linux, and a separate plug-in can follow a track in your DAW.",
+      "comparison": {
+        "title": "time to process a 40 ms accompaniment block",
+        "caption": "Median processing time in the Jam timing test. The Spark ran over a tunnel. On Spark Vulkan, two of three runs were late before the change and none were late after it.",
+        "url": "https://github.com/betweentwomidnights/mrt.cpp/pull/2",
+        "unit": "ms",
+        "axis": [
+          0,
+          40
+        ],
+        "rows": [
+          {
+            "label": "RTX 5070 laptop, Vulkan",
+            "before": [
+              28.5,
+              28.5
+            ],
+            "after": [
+              25,
+              25
+            ]
+          },
+          {
+            "label": "RTX 5070 laptop, CUDA",
+            "before": [
+              25.4,
+              25.4
+            ],
+            "after": [
+              23.8,
+              23.8
+            ]
+          },
+          {
+            "label": "DGX Spark, Vulkan",
+            "before": [
+              39.4,
+              39.4
+            ],
+            "after": [
+              34.3,
+              34.3
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-11",
       "title": "training magenta realtime 3 to play along",
