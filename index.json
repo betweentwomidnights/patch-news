@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-12-12",
+  "checkedThrough": "2026-12-13",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -131,9 +131,19 @@
       "status": "posted",
       "releases": 1,
       "merges": 7
+    },
+    "2026-12-13": {
+      "status": "posted",
+      "releases": 1,
+      "merges": 2
     }
   },
   "posts": [
+    {
+      "date": "2026-12-13",
+      "title": "new sound controls for darius and a first m4 test",
+      "summary": "Darius can now follow your playing or style prompt more closely, and an Apple Silicon test build rendered its first accompaniment."
+    },
     {
       "date": "2026-12-12",
       "title": "darius gets a native release and jam moves into the daw",
