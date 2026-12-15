@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-12-13",
+  "checkedThrough": "2026-12-14",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -136,9 +136,19 @@
       "status": "posted",
       "releases": 1,
       "merges": 2
+    },
+    "2026-12-14": {
+      "status": "posted",
+      "releases": 1,
+      "merges": 9
     }
   },
   "posts": [
+    {
+      "date": "2026-12-14",
+      "title": "darius ships on apple silicon and lands in gary",
+      "summary": "the Mac engine is downloadable, and gary’s upcoming MRT3 tab can add a backing part to a recording using a local or hosted engine."
+    },
     {
       "date": "2026-12-13",
       "title": "new sound controls for darius and a first m4 test",
