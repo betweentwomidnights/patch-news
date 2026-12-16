@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-12-14",
+  "checkedThrough": "2026-12-15",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -141,9 +141,59 @@
       "status": "posted",
       "releases": 1,
       "merges": 9
+    },
+    "2026-12-15": {
+      "status": "posted",
+      "releases": 7,
+      "merges": 17
     }
   },
   "posts": [
+    {
+      "date": "2026-12-15",
+      "title": "mrt3 accompaniment ships in gary",
+      "summary": "gary can now add backing parts to a recording, and a separate plug-in can play along live inside your DAW.",
+      "videos": [
+        {
+          "id": "J00aCi6mfds",
+          "title": "magenta realtime 3 live on an 8GB laptop GPU - gary4juce"
+        }
+      ],
+      "comparison": {
+        "title": "time to process a 40 ms audio block",
+        "caption": "Median time on an RTX 5070 laptop GPU, using 48 seconds of input and the Q4_K_M model. This measures processing time per block.",
+        "url": "https://github.com/betweentwomidnights/mrt.cpp/releases/tag/v0.4.0",
+        "unit": "ms",
+        "axis": [
+          0,
+          40
+        ],
+        "rows": [
+          {
+            "label": "CUDA",
+            "before": [
+              27.8,
+              27.8
+            ],
+            "after": [
+              18.6,
+              18.6
+            ]
+          },
+          {
+            "label": "Vulkan",
+            "before": [
+              27.1,
+              27.1
+            ],
+            "after": [
+              24.6,
+              24.6
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-14",
       "title": "darius ships on apple silicon and lands in gary",
