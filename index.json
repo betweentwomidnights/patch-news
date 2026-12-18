@@ -144,12 +144,12 @@
     },
     "2026-12-15": {
       "status": "posted",
-      "releases": 7,
-      "merges": 17
+      "releases": 9,
+      "merges": 21
     },
     "2026-12-16": {
-      "status": "quiet",
-      "releases": 0,
+      "status": "posted",
+      "releases": 1,
       "merges": 0
     },
     "2026-12-17": {
@@ -159,6 +159,11 @@
     }
   },
   "posts": [
+    {
+      "date": "2026-12-16",
+      "title": "ace music takes tempo and key requests",
+      "summary": "the local ACE Music server can check a generated score against the tempo and key you asked for before rendering audio."
+    },
     {
       "date": "2026-12-15",
       "title": "mrt3 accompaniment ships in gary",
