@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-12-17",
+  "checkedThrough": "2026-12-18",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -156,9 +156,19 @@
       "status": "quiet",
       "releases": 0,
       "merges": 0
+    },
+    "2026-12-18": {
+      "status": "posted",
+      "releases": 0,
+      "merges": 1
     }
   },
   "posts": [
+    {
+      "date": "2026-12-18",
+      "title": "ace music tests a longer opening on m4",
+      "summary": "an ACE Music preview did less work to render a two-minute score on an M4 MacBook Air, although render times varied across runs."
+    },
     {
       "date": "2026-12-16",
       "title": "ace music takes tempo and key requests",
