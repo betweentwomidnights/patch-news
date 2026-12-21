@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-12-19",
+  "checkedThrough": "2026-12-20",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -166,9 +166,19 @@
       "status": "posted",
       "releases": 0,
       "merges": 10
+    },
+    "2026-12-20": {
+      "status": "posted",
+      "releases": 4,
+      "merges": 2
     }
   },
   "posts": [
+    {
+      "date": "2026-12-20",
+      "title": "ace music can end a song on its own",
+      "summary": "ACE Music now takes a target length and a hard limit, then reports whether the song ended on its own or ran into a limit."
+    },
     {
       "date": "2026-12-19",
       "title": "ace music tests a faster render on cuda",
