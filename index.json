@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-12-20",
+  "checkedThrough": "2026-12-21",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -171,9 +171,19 @@
       "status": "posted",
       "releases": 4,
       "merges": 2
+    },
+    "2026-12-21": {
+      "status": "posted",
+      "releases": 2,
+      "merges": 2
     }
   },
   "posts": [
+    {
+      "date": "2026-12-21",
+      "title": "ace music exports midi you can edit",
+      "summary": "ACE Music can export melody and chords as MIDI and make quick score edits, including changing key or halving the tempo."
+    },
     {
       "date": "2026-12-20",
       "title": "ace music can end a song on its own",
