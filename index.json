@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-12-22",
+  "checkedThrough": "2026-12-23",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -181,9 +181,42 @@
       "status": "posted",
       "releases": 7,
       "merges": 6
+    },
+    "2026-12-23": {
+      "status": "posted",
+      "releases": 0,
+      "merges": 2
     }
   },
   "posts": [
+    {
+      "date": "2026-12-23",
+      "title": "yue2 can keep your original take",
+      "summary": "An experimental YuE2 option keeps the original recording at the start of a continuation and blends into the new audio.",
+      "comparison": {
+        "title": "waveform match at the handoff",
+        "caption": "Measured on CUDA with an 8 GB RTX 5070 laptop GPU and the Q4_K_M model. A score of 1 means the waveforms match in shape. This measures the join, before the original take is spliced back in.",
+        "url": "https://github.com/betweentwomidnights/yuey.cpp/pull/70",
+        "unit": "correlation",
+        "axis": [
+          -0.2,
+          1
+        ],
+        "rows": [
+          {
+            "label": "opening waveform",
+            "before": [
+              -0.14,
+              0.4
+            ],
+            "after": [
+              0.74,
+              0.97
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-22",
       "title": "ace music ships in carey",
