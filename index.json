@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-12-23",
+  "checkedThrough": "2026-12-24",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -186,9 +186,42 @@
       "status": "posted",
       "releases": 0,
       "merges": 2
+    },
+    "2026-12-24": {
+      "status": "posted",
+      "releases": 7,
+      "merges": 21
     }
   },
   "posts": [
+    {
+      "date": "2026-12-24",
+      "title": "mrt2 tries a playable midi instrument",
+      "summary": "A Windows prototype lets you play Magenta RealTime 2 from a MIDI keyboard, and Gary’s desktop companion ships new audio continuation options.",
+      "comparison": {
+        "title": "offline renders that kept the requested tempo",
+        "caption": "Six renders per setting with one prompt on MRT2 Base Q8_0 at 84, 110 and 140 BPM. The count-in drums are left out of the finished audio.",
+        "url": "https://github.com/betweentwomidnights/mrt.cpp/pull/26",
+        "unit": "renders",
+        "axis": [
+          0,
+          6
+        ],
+        "rows": [
+          {
+            "label": "beat retriggers + count-in",
+            "before": [
+              0,
+              0
+            ],
+            "after": [
+              6,
+              6
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-23",
       "title": "yue2 can keep your original take",
