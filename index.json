@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-12-24",
+  "checkedThrough": "2026-12-25",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -191,9 +191,40 @@
       "status": "posted",
       "releases": 7,
       "merges": 21
+    },
+    "2026-12-25": {
+      "status": "posted",
+      "releases": 1,
+      "merges": 5
     }
   },
   "posts": [
+    {
+      "date": "2026-12-25",
+      "title": "stable audio 3 can reopen a render before it becomes audio",
+      "summary": "Stable Audio 3 can save a render midway through the workflow so you can regenerate a section before exporting audio.",
+      "diagram": {
+        "title": "save, revise, then export",
+        "caption": "Available in the Stable Audio 3 engine’s command-line tool and server after building the merged work.",
+        "steps": [
+          {
+            "label": "Save the latent",
+            "detail": "Store the model’s render state before converting it to audio.",
+            "url": "https://github.com/betweentwomidnights/sa3.cpp/pull/123"
+          },
+          {
+            "label": "Regenerate a section",
+            "detail": "Open the saved state and select the range you want to redo.",
+            "url": "https://github.com/betweentwomidnights/sa3.cpp/pull/123"
+          },
+          {
+            "label": "Export audio",
+            "detail": "Decode the revised state when you want to hear or save it.",
+            "url": "https://github.com/betweentwomidnights/sa3.cpp/pull/123"
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-24",
       "title": "mrt2 tries a playable midi instrument",
