@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-12-25",
+  "checkedThrough": "2026-12-26",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -196,9 +196,53 @@
       "status": "posted",
       "releases": 1,
       "merges": 5
+    },
+    "2026-12-26": {
+      "status": "posted",
+      "releases": 0,
+      "merges": 10
     }
   },
   "posts": [
+    {
+      "date": "2026-12-26",
+      "title": "stable audio 3 runs on the radeon rx 9070 xt",
+      "summary": "Stable Audio 3 passed its Linux ROCm tests on a Radeon RX 9070 XT, including repeat renders that matched byte for byte.",
+      "comparison": {
+        "title": "stable audio 3 timing on the rx 9070 xt",
+        "caption": "Linux ROCm, 10-second medium F32 render, eight steps, seed 42. Compares flash attention off and on. Cold start includes setup, while compute totals the model stages.",
+        "url": "https://github.com/betweentwomidnights/sa3.cpp/commit/872172dc24570d9e71f3d7a116e736585367b94e",
+        "unit": "s",
+        "axis": [
+          0,
+          8
+        ],
+        "rows": [
+          {
+            "label": "Cold start",
+            "before": [
+              7.68,
+              7.68
+            ],
+            "after": [
+              6.16,
+              6.16
+            ]
+          },
+          {
+            "label": "Model compute",
+            "before": [
+              1.18,
+              1.18
+            ],
+            "after": [
+              1.23,
+              1.23
+            ]
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-25",
       "title": "stable audio 3 can reopen a render before it becomes audio",
