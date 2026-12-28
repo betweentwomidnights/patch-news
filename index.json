@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-12-26",
+  "checkedThrough": "2026-12-27",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -201,9 +201,19 @@
       "status": "posted",
       "releases": 0,
       "merges": 10
+    },
+    "2026-12-27": {
+      "status": "posted",
+      "releases": 4,
+      "merges": 2
     }
   },
   "posts": [
+    {
+      "date": "2026-12-27",
+      "title": "mrt2keys ships for windows and mac",
+      "summary": "You can now play Magenta RealTime 2 from a MIDI keyboard or track in a standalone app or VST3."
+    },
     {
       "date": "2026-12-26",
       "title": "stable audio 3 runs on the radeon rx 9070 xt",
