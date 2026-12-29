@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-12-27",
+  "checkedThrough": "2026-12-28",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -206,9 +206,40 @@
       "status": "posted",
       "releases": 4,
       "merges": 2
+    },
+    "2026-12-28": {
+      "status": "posted",
+      "releases": 4,
+      "merges": 5
     }
   },
   "posts": [
+    {
+      "date": "2026-12-28",
+      "title": "ace music can remix a song in 7/8",
+      "summary": "ACE Music can recover a 7/8 rhythm from a misbarred transcription and use it to guide a remix.",
+      "diagram": {
+        "title": "how ace music keeps the count in seven",
+        "caption": "A conceptual view of the score edit. The remix still depends on the transcriber getting the beats right.",
+        "steps": [
+          {
+            "label": "Find the sevens",
+            "detail": "Look for the repeating seven-eighth-note pattern in the transcription.",
+            "url": "https://github.com/betweentwomidnights/acemusic.cpp/pull/17"
+          },
+          {
+            "label": "Move the bar lines",
+            "detail": "Restore bars in seven while keeping the notes in time.",
+            "url": "https://github.com/betweentwomidnights/acemusic.cpp/pull/17"
+          },
+          {
+            "label": "Give the model a bass pattern",
+            "detail": "Feed it alternating 4/4 and 3/4 bars at double tempo with 2+2+3 accents.",
+            "url": "https://github.com/betweentwomidnights/acemusic.cpp/pull/16"
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-27",
       "title": "mrt2keys ships for windows and mac",
