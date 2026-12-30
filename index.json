@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-12-28",
+  "checkedThrough": "2026-12-29",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -211,9 +211,19 @@
       "status": "posted",
       "releases": 4,
       "merges": 5
+    },
+    "2026-12-29": {
+      "status": "posted",
+      "releases": 4,
+      "merges": 6
     }
   },
   "posts": [
+    {
+      "date": "2026-12-29",
+      "title": "darius plays your midi in gary4juce 5.3",
+      "summary": "Gary’s desktop update can turn MIDI notes into audio with Magenta RealTime 2 and change the meter of an existing score."
+    },
     {
       "date": "2026-12-28",
       "title": "ace music can remix a song in 7/8",
