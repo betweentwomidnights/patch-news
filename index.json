@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedThrough": "2026-12-29",
+  "checkedThrough": "2026-12-30",
   "days": {
     "2026-11-17": {
       "status": "posted",
@@ -216,9 +216,19 @@
       "status": "posted",
       "releases": 4,
       "merges": 6
+    },
+    "2026-12-30": {
+      "status": "posted",
+      "releases": 3,
+      "merges": 10
     }
   },
   "posts": [
+    {
+      "date": "2026-12-30",
+      "title": "gary4juce can turn your audio into midi",
+      "summary": "Gary can transcribe recordings, renders, and stems into separate MIDI tracks you can edit in your DAW."
+    },
     {
       "date": "2026-12-29",
       "title": "darius plays your midi in gary4juce 5.3",
