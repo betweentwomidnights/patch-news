@@ -13,5 +13,6 @@
   "betweentwomidnights/ggml",
   "betweentwomidnights/the-patch-next",
   "betweentwomidnights/mrt.cpp",
-  "betweentwomidnights/acemusic.cpp"
+  "betweentwomidnights/acemusic.cpp",
+  "betweentwomidnights/drumform.cpp"
 ]

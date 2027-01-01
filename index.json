@@ -223,12 +223,17 @@
       "merges": 10
     },
     "2026-12-31": {
-      "status": "quiet",
+      "status": "posted",
       "releases": 0,
       "merges": 1
     }
   },
   "posts": [
+    {
+      "date": "2026-12-31",
+      "title": "drumform comes to the daw",
+      "summary": "a six-pad instrument makes individual drum sounds from text prompts, with the model running locally in the plug-in."
+    },
     {
       "date": "2026-12-30",
       "title": "gary4juce can turn your audio into midi",
